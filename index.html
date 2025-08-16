@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>RPG Turn-Based — หน้าบ้าน</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>RPG Turn-Based — ตัวอย่าง</h1>
+      <div class="small">เล่นได้ทันที • บันทึกสถานะในเบราว์เซอร์</div>
+    </header>
+
+    <main class="play-area">
+      <section class="panel player">
+        <h3>ตัวละครของคุณ</h3>
+        <div id="playerName">นักผจญภัย</div>
+        <div class="hpbar"><div id="playerHP" class="hpfill"></div></div>
+        <div class="hpbar"><div id="playerMP" class="mpfill"></div></div>
+        <div class="stats">LV <span id="playerLevel">1</span> • EXP <span id="playerExp">0</span>/<span id="expForNext">10</span></div>
+
+        <div class="controls">
+          <button id="btnAttack">โจมตี</button>
+          <button id="btnDefend">ป้องกัน</button>
+          <button id="btnSkill">สกิล</button>
+        </div>
+
+        <div class="items" id="itemList"></div>
+
+        <div class="actions">
+          <button id="btnSave">บันทึก</button>
+          <button id="btnReset">รีเซ็ต</button>
+        </div>
+      </section>
+
+      <section class="panel enemy">
+        <h3>ศัตรู</h3>
+        <div id="enemyName">-</div>
+        <div class="hpbar"><div id="enemyHP" class="hpfill"></div></div>
+        <div>ATK <span id="enemyAtk">0</span> • DEF <span id="enemyDef">0</span></div>
+
+        <div><button id="btnNextEnemy">ศัตรูถัดไป</button></div>
+
+        <h4>บันทึกเหตุการณ์</h4>
+        <div id="log" class="log"></div>
+      </section>
+    </main>
+
+    <footer>วางโปรเจกต์นี้บน GitHub แล้วเปิด Pages เพื่อโชว์เป็นเว็บไซต์หรือใช้ workflow เพื่อ deploy อัตโนมัติ</footer>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
